@@ -1,0 +1,23 @@
+{
+"next": [
+"usermgrproxy.dll",
+"f7655256415b1a49699c36c70068389163becb269d9f8995f46c4ed38ac6bd9f"
+],
+"next_updates": null,
+"pending": {},
+"retry": [
+[
+"imepadsv.exe",
+"810d3292e5bdaf7ce41d3e4aa4ed334968e2b827214512be423dd4f47a2dcdd7"
+],
+[
+"winbio.dll",
+"e955cbe3030f9209b371ea8d87d87c7ab1e1916e5c632cc65721f8ce65327115"
+],
+[
+"wwaapi.dll",
+"457c549c237f239142198d594fc807617aa921154e04929ed82bc02756921552"
+]
+],
+"updates": null
+}
