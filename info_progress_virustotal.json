@@ -6,5 +6,9 @@
 "next_updates": null,
 "pending": {},
 "retry": [],
-"updates": null
+"updates": [
+"KB5134642",
+"KB5135566",
+"KB5135564"
+]
 }
