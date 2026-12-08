@@ -1,4 +1,11 @@
 {
-"next": null,
-"updates": []
+"next": [
+"acmigration.dll",
+"db17afccb15ea44025706bc6fcf25bded8cd844c9d85cdbb7a3613d3c03a7858"
+],
+"updates": [
+"KB5134642",
+"KB5135566",
+"KB5135564"
+]
 }
