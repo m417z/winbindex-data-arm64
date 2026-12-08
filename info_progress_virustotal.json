@@ -1,0 +1,14 @@
+{
+"next": [
+"wlidcredprov.dll",
+"3a2d08c8260359130bfbac67f06969065fbeff59f3c64f8fb313f77aed3b03ff"
+],
+"next_updates": null,
+"pending": {},
+"retry": [],
+"updates": [
+"KB5134642",
+"KB5135566",
+"KB5135564"
+]
+}
