@@ -5,11 +5,23 @@
 ],
 "next_updates": null,
 "pending": {},
-"retry": [],
-"updates": [
-"KB5134642",
-"KB5135566",
-"KB5135564",
-"KB5134650"
+"retry": [
+[
+"pcaui.exe",
+"5243b2427f6f7f23cd57190f4c0f3d64ee3a71cba9e0fdb6574b65534dabf471"
+],
+[
+"tifilefetcher.exe",
+"3423a449a6a1dc8d22448b9856991866a217490fc922b748b99fcd5edb7526e7"
+],
+[
+"tifilefetcher.exe",
+"a2bad6554b44f4c5302bf0630ebb0a05ef9f0c09d9cdd059f87208a586147bd7"
+],
+[
+"w32tm.exe",
+"85dee3eaad9772ef81572c93218a822398529bd30579c85bb936cc458e9b79b9"
 ]
+],
+"updates": null
 }
