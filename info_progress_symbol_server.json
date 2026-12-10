@@ -1,12 +1,4 @@
 {
-"next": [
-"explorer.exe",
-"828d58db306a41b14c45e88598e83dfa093b7c1a2754c4f03e33d0de867f40bf"
-],
-"updates": [
-"KB5134642",
-"KB5135566",
-"KB5135564",
-"KB5134650"
-]
+"next": null,
+"updates": []
 }
