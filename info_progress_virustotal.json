@@ -7,20 +7,12 @@
 "pending": {},
 "retry": [
 [
-"pcaui.exe",
-"5243b2427f6f7f23cd57190f4c0f3d64ee3a71cba9e0fdb6574b65534dabf471"
+"manage-bde.exe",
+"c8cd1e410177aee167674443d76f07539fb0d40b2a8b7f557ec5f26761294a99"
 ],
 [
-"tifilefetcher.exe",
-"3423a449a6a1dc8d22448b9856991866a217490fc922b748b99fcd5edb7526e7"
-],
-[
-"tifilefetcher.exe",
-"a2bad6554b44f4c5302bf0630ebb0a05ef9f0c09d9cdd059f87208a586147bd7"
-],
-[
-"w32tm.exe",
-"85dee3eaad9772ef81572c93218a822398529bd30579c85bb936cc458e9b79b9"
+"tiworker.exe",
+"99b9248f0b20cf5aa691aaf923d846636ffb0fddfd9a8ec41bdab846423af7c8"
 ]
 ],
 "updates": null
