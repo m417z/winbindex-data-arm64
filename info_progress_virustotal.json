@@ -1,15 +1,10 @@
 {
 "next": [
-"tzsync.exe",
-"072623a7e9b247a32ddf44c252e9b3c172a2551080d938bab56cbe5da5a69cb5"
+"microsoftaccountwamextension.dll",
+"3a57304f73206dac50cd2f56fa2576ac244f4fda860167017e589ee94688bb15"
 ],
 "next_updates": null,
 "pending": {},
-"retry": [
-[
-"photoscreensaver.scr",
-"178abac5dec5fd1f32b1593c577c7ad553ab7f898bef3ec1bf83a2eea8b1dd8c"
-]
-],
+"retry": [],
 "updates": null
 }
