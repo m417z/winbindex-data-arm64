@@ -1,15 +1,10 @@
 {
 "next": [
-"systemsettingsbroker.exe",
-"baa6327f559a693855ddf7a864b2e4a26f92e03ea68fa55409a7d530ee012508"
+"msctf.dll",
+"01870fbee357e9dd729d86210a8b41919db543d438839cd79b33cffb0570b416"
 ],
 "next_updates": null,
 "pending": {},
-"retry": [
-[
-"cscript.exe",
-"2e5c04cc62cb08f1bf69221f24e53b13b26198a28d0163002edb614405b5c3eb"
-]
-],
+"retry": [],
 "updates": null
 }
