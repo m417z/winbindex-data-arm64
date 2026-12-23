@@ -4,10 +4,10 @@
 Total amount of supported PE files: 740,337
 
 * No information: 3,568
-* Delta file information (multiple links): 47,580
-* Delta file information: 418,464
-* PE file information: 100,984
-* Full information (VirusTotal): 169,741
+* Delta file information (multiple links): 47,578
+* Delta file information: 418,460
+* PE file information: 100,981
+* Full information (VirusTotal): 169,750
 * Full information (file): 0
 
 Some stats:
