@@ -1,10 +1,19 @@
 {
 "next": [
-"windows.internal.management.dll",
-"18e5983afbca33fc7e89f2f642e17d74595b2e9ddbbaa7d598e12393ea45a7af"
+"offreg.dll",
+"6a6919d06a320a94b0d62ae45ab659dbf1c6e92611b4142f1805b5fb60096576"
 ],
 "next_updates": null,
 "pending": {},
-"retry": [],
+"retry": [
+[
+"daxexec.dll",
+"5a0db81dbd38300a57d7740fe2e8d576c0c0c72036d92ed1db57655a00c38fad"
+],
+[
+"wudfcompanionhost.exe",
+"9323d50dc96d78702b290e7385806f764c6134943292f240306400db639c861e"
+]
+],
 "updates": null
 }
