@@ -1,18 +1,14 @@
 {
 "next": [
-"offreg.dll",
-"6a6919d06a320a94b0d62ae45ab659dbf1c6e92611b4142f1805b5fb60096576"
+"fontsub.dll",
+"29466ec4d17d04e72a0c41490059ebcf3dc70cf3f64ba1baefcddb66353298de"
 ],
 "next_updates": null,
 "pending": {},
 "retry": [
 [
-"daxexec.dll",
-"5a0db81dbd38300a57d7740fe2e8d576c0c0c72036d92ed1db57655a00c38fad"
-],
-[
-"wudfcompanionhost.exe",
-"9323d50dc96d78702b290e7385806f764c6134943292f240306400db639c861e"
+"vhdmp.sys",
+"3b6b0e42bd84aa5e9ac72927ff288b8a208af685fdfe95ea92b7783297f38110"
 ]
 ],
 "updates": null
