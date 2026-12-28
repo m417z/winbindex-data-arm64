@@ -1,15 +1,10 @@
 {
 "next": [
-"fontsub.dll",
-"29466ec4d17d04e72a0c41490059ebcf3dc70cf3f64ba1baefcddb66353298de"
+"vc_redist.arm64.exe",
+"8a81a52b7ff6b194cb88e1bb48d597b6588d2b840552909359f286fb1699235c"
 ],
 "next_updates": null,
 "pending": {},
-"retry": [
-[
-"vhdmp.sys",
-"3b6b0e42bd84aa5e9ac72927ff288b8a208af685fdfe95ea92b7783297f38110"
-]
-],
+"retry": [],
 "updates": null
 }
