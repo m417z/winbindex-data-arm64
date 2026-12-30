@@ -1,8 +1,5 @@
 {
-"next": [
-"gdi32.dll",
-"3f648ed85465940330ae49e716d2c558118f1e1528ab461c4ca7ba0164982d45"
-],
+"next": null,
 "next_updates": null,
 "pending": {},
 "retry": [],
