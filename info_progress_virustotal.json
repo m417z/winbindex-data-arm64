@@ -1,5 +1,8 @@
 {
-"next": null,
+"next": [
+"rdmsinst.dll",
+"4ad536c93d15ef8ae248b66596b23110085f17e301d9de6810d767f9249ecbbc"
+],
 "next_updates": null,
 "pending": {},
 "retry": [],
